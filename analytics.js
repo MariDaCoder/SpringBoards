@@ -611,15 +611,14 @@
     banner.innerHTML = `
       <div class="sb-consent-banner__inner">
         <div class="sb-consent-banner__copy">
-          <strong class="sb-consent-banner__title">Privacy &amp; Cookie Consent Preferences</strong>
           <p class="sb-consent-banner__desc">
-            We use essential security storage so WIOA eligibility checks, Career Center maps, and intake forms always work reliably. With your permission, we coordinate deduplicated <strong>Google Analytics 4</strong>, <strong>Google Optimize</strong> experience settings, and <strong>Meta Pixel</strong> outreach measurement.
+            We use essential cookies and optional analytics. <a href="/utility/privacy-terms" class="sb-consent-link">Privacy Notice</a>
           </p>
         </div>
         <div class="sb-consent-banner__actions">
-          <button type="button" class="sb-consent-btn sb-consent-btn--primary" id="sbConsentAcceptAllBtn">✓ Accept All</button>
+          <button type="button" class="sb-consent-btn sb-consent-btn--primary" id="sbConsentAcceptAllBtn">Accept</button>
           <button type="button" class="sb-consent-btn sb-consent-btn--secondary" id="sbConsentEssentialOnlyBtn">Essential Only</button>
-          <button type="button" class="sb-consent-btn sb-consent-btn--ghost" id="sbConsentCustomizeBtn" aria-expanded="false" aria-controls="sbConsentPreferencesDrawer">⚙ Customize</button>
+          <button type="button" class="sb-consent-btn sb-consent-btn--ghost" id="sbConsentCustomizeBtn" aria-expanded="false" aria-controls="sbConsentPreferencesDrawer">Manage</button>
         </div>
       </div>
       <div class="sb-consent-drawer" id="sbConsentPreferencesDrawer" hidden>
@@ -627,28 +626,28 @@
           <label class="sb-consent-option">
             <input type="checkbox" checked disabled aria-label="Strictly Necessary and Essential Functionality (Always Active)">
             <span>
-              <strong>✓ Strictly Necessary &amp; Essential Functionality [Always Active]</strong>
-              <small>Required for WIOA Activity 220 eligibility checks, form submissions, Google Maps Career Center directions, and bilingual (EN/ES) switching (<code>functionality_storage</code> &amp; <code>security_storage</code>).</small>
+              <strong>Essential (Always Active)</strong>
+              <small>Required for forms, eligibility checks, and site security.</small>
             </span>
           </label>
           <label class="sb-consent-option">
             <input type="checkbox" id="sbConsentToggleAnalytics" ${activeConsent.analytics_storage === 'granted' ? 'checked' : ''}>
             <span>
-              <strong>Google Analytics 4 &amp; Google Optimize [Optional]</strong>
-              <small>Coordinates anonymous pageviews, Core Web Vitals, and site optimization via <code>${GA_MEASUREMENT_ID}</code> (<code>analytics_storage</code> &amp; <code>personalization_storage</code>).</small>
+              <strong>Analytics (Optional)</strong>
+              <small>Anonymous site usage via Google Analytics 4 (<code>${GA_MEASUREMENT_ID}</code>).</small>
             </span>
           </label>
           <label class="sb-consent-option">
             <input type="checkbox" id="sbConsentToggleMarketing" ${activeConsent.ad_storage === 'granted' ? 'checked' : ''}>
             <span>
-              <strong>Meta Pixel &amp; Community Outreach Tags [Optional]</strong>
-              <small>Enables event-ID deduplicated Meta Pixel (<code>${META_PIXEL_ID}</code>) conversion measurement for community recruitment campaigns (<code>ad_storage</code> &amp; <code>ad_personalization</code>).</small>
+              <strong>Outreach (Optional)</strong>
+              <small>Community recruitment measurement via Meta Pixel (<code>${META_PIXEL_ID}</code>).</small>
             </span>
           </label>
         </div>
         <div class="sb-consent-drawer__footer">
-          <a href="/utility/privacy-terms" class="sb-consent-link">View Privacy &amp; WIOA Governance Notice</a>
-          <button type="button" class="sb-consent-btn sb-consent-btn--primary" id="sbConsentSaveCustomBtn">✓ Save My Preferences</button>
+          <a href="/utility/privacy-terms" class="sb-consent-link">Privacy &amp; Terms</a>
+          <button type="button" class="sb-consent-btn sb-consent-btn--primary" id="sbConsentSaveCustomBtn">Save</button>
         </div>
       </div>
     `;
