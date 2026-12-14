@@ -1772,8 +1772,20 @@
     var ctaHref = el.getAttribute('data-prop-cta-href');
 
     el.querySelectorAll('.nav-logo').forEach(function (logoImg) {
-      logoImg.setAttribute('src', '/assets/aistudio/springboards_logo_white_text.webp?v=20261118-opt');
-      logoImg.setAttribute('width', logoImg.getAttribute('width') || '260');
+      var logoVersion = '20261214-wordmark';
+      var pictureEl = logoImg.closest('picture');
+      if (pictureEl) {
+        pictureEl.querySelectorAll('source').forEach(function (sourceEl) {
+          var type = (sourceEl.getAttribute('type') || '').toLowerCase();
+          if (type === 'image/avif') {
+            sourceEl.setAttribute('srcset', '/assets/aistudio/springboards_logo_white_text.avif?v=' + logoVersion);
+          } else if (type === 'image/webp') {
+            sourceEl.setAttribute('srcset', '/assets/aistudio/springboards_logo_white_text.webp?v=' + logoVersion);
+          }
+        });
+      }
+      logoImg.setAttribute('src', '/assets/aistudio/springboards_logo_white_text.webp?v=' + logoVersion);
+      logoImg.setAttribute('width', logoImg.getAttribute('width') || '200');
       logoImg.setAttribute('height', logoImg.getAttribute('height') || '52');
       logoImg.setAttribute('loading', 'eager');
       logoImg.setAttribute('fetchpriority', 'high');

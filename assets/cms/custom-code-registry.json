@@ -80,7 +80,9 @@
       "productionUrl": "https://springboardsfcd.org/styles.css?v=3.3.0",
       "cacheControl": "public, max-age=3600, stale-while-revalidate=86400",
       "corsEnabled": true,
-      "description": "Consolidated 3-tier custom CSS design system (primitive palette, semantic tokens, reusable layout & component classes)."
+      "description": "Consolidated 3-tier custom CSS design system (primitive palette, semantic tokens, reusable layout & component classes).",
+      "integrity": "sha256-ID72hM3c3PaJp6WbP5k5M94oq9q+H8c06sI+qXABKYA=",
+      "bytes": 335847
     },
     {
       "id": "code-components-js",
@@ -92,7 +94,9 @@
       "productionUrl": "https://springboardsfcd.org/components.js?v=3.3.0",
       "cacheControl": "public, max-age=3600, stale-while-revalidate=86400",
       "corsEnabled": true,
-      "description": "Declarative UI component runtime, relational CMS schema engine, bilingual i18n switcher, and custom code host resolver."
+      "description": "Declarative UI component runtime, relational CMS schema engine, bilingual i18n switcher, and custom code host resolver.",
+      "integrity": "sha256-HoijD/nGA23pM/Pybogym7XYYcTc2kCEWgnRI//0lCw=",
+      "bytes": 162698
     },
     {
       "id": "code-main-js",
@@ -104,7 +108,9 @@
       "productionUrl": "https://springboardsfcd.org/main.js?v=3.3.0",
       "cacheControl": "public, max-age=3600, stale-while-revalidate=86400",
       "corsEnabled": true,
-      "description": "Interactive navigation, accessible modal dialogs, form validation states, and smart phone call/modal routing."
+      "description": "Interactive navigation, accessible modal dialogs, form validation states, and smart phone call/modal routing.",
+      "integrity": "sha256-Oa+GGbk/2h22+FFnxZdanBYoraA7MjPCILMDJeODqEQ=",
+      "bytes": 84169
     },
     {
       "id": "code-eligibility-js",
@@ -116,7 +122,9 @@
       "productionUrl": "https://springboardsfcd.org/eligibility.js?v=3.3.0",
       "cacheControl": "public, max-age=3600, stale-while-revalidate=86400",
       "corsEnabled": true,
-      "description": "WIOA Activity Code 220 & OJT multi-step eligibility wizard, Career Center matcher, and verification pass generator."
+      "description": "WIOA Activity Code 220 & OJT multi-step eligibility wizard, Career Center matcher, and verification pass generator.",
+      "integrity": "sha256-1oeHYhx9mSoZbwY+latpeLp/o3cVzchx/0UJ/2mBNok=",
+      "bytes": 70428
     },
     {
       "id": "code-analytics-tms-js",
@@ -128,7 +136,9 @@
       "productionUrl": "https://springboardsfcd.org/analytics.js?v=3.3.0",
       "cacheControl": "public, max-age=3600, stale-while-revalidate=86400",
       "corsEnabled": true,
-      "description": "Centralized Tag Management System (GTM-SBFCD26 / window.dataLayer), Firebase + GA4 bridge, Consent Mode v2 controller, Core Web Vitals, and conversion funnel telemetry."
+      "description": "Centralized Tag Management System (GTM-SBFCD26 / window.dataLayer), Firebase + GA4 bridge, Consent Mode v2 controller, Core Web Vitals, and conversion funnel telemetry.",
+      "integrity": "sha256-r3pdjlOv+AXMRyKUFZlG43W4D6VguplOPKDrl2qkIBw=",
+      "bytes": 42503
     },
     {
       "id": "code-workspace-sheets-js",
@@ -140,7 +150,9 @@
       "productionUrl": "https://springboardsfcd.org/workspace-sheets.js?v=3.3.0",
       "cacheControl": "public, max-age=3600, stale-while-revalidate=86400",
       "corsEnabled": true,
-      "description": "Client-side Google Workspace OAuth 2.0 Bearer token integration for syncing 10-column Master Candidate & Intake Tracker sheets."
+      "description": "Client-side Google Workspace OAuth 2.0 Bearer token integration for syncing 10-column Master Candidate & Intake Tracker sheets.",
+      "integrity": "sha256-ywYdAm0TjDPVRWpfW3QKnrHG0xRwY4EEYQPcw2x+IcE=",
+      "bytes": 53630
     }
   ],
   "tagManagementSystem": {
@@ -235,7 +247,10 @@
   },
   "formSynthesisAndWebhooks": {
     "crmPolicy": "First-Party Google Workspace + Firestore (main) + Cloud SQL + Signed Webhooks (Marketo & HubSpot Explicitly Prohibited)",
-    "prohibitedPlatforms": ["Marketo", "HubSpot"],
+    "prohibitedPlatforms": [
+      "Marketo",
+      "HubSpot"
+    ],
     "webhookSigningHeader": "X-Springboards-Signature-256",
     "webhookAlgorithm": "HMAC-SHA256",
     "statusEndpoint": "/api/integrations/status",
@@ -245,7 +260,15 @@
     "platform": "SpringboardsCMP",
     "bannerElementId": "sbConsentBanner",
     "storageKey": "sb_visitor_consent_preferences_v2",
-    "essentialCategoriesAlwaysGranted": ["functionality_storage", "security_storage"],
-    "visitorControlledCategories": ["analytics_storage", "ad_storage", "ad_user_data", "ad_personalization"]
+    "essentialCategoriesAlwaysGranted": [
+      "functionality_storage",
+      "security_storage"
+    ],
+    "visitorControlledCategories": [
+      "analytics_storage",
+      "ad_storage",
+      "ad_user_data",
+      "ad_personalization"
+    ]
   }
 }
